@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Ministério de Louvor BCM"},{"path":"/songs","title":"Cifras"},{"path":"/playlists","title":"Playlists"},{"path":"/team","title":"Equipe"},{"path":"/schedule","title":"Escalas"},{"path":"/settings","title":"Configurações"},{"path":"/reader/:id","title":"Leitor de cifras"}]}
