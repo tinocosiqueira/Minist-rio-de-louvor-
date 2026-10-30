@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Ministério de Louvor BCM",
+  "short_name": "Ministério de Louvor BCM",
+  "description": "Cifras, equipe e escalas de apresentações disponíveis offline.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F0E7",
+  "theme_color": "#1E4B3F",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
